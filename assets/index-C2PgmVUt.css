@@ -1,0 +1,1 @@
+*,:before,:after{box-sizing:border-box}html,body,#root{min-height:100%}body{background:#fff;margin:0}.drag-handle{touch-action:none;cursor:grab}.drag-handle:active{cursor:grabbing}.rank-ghost{opacity:.45}@media (prefers-reduced-motion:reduce){*,:before,:after{transition:none!important;animation:none!important}}
